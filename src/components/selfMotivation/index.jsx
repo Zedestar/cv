@@ -1,6 +1,6 @@
 function SelfMotivation() {
   return (
-    <div>
+    <div className="text-sm font-thin">
       <p>
         Self-motivated and detail-oriented frontend developer with practical
         experience in building responsive and interactive web and mobile

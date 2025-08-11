@@ -1,0 +1,16 @@
+import DynamicList from "../dynamicList";
+
+function SkillItem() {
+  return (
+    <div>
+      <div className="h-2 w-2 rounded-full bg-lime-800 text-transparent">f</div>
+      <div>
+        <b>Language:</b>
+        <p>Python, Jave, C++, C#, Php, JavaScript, Dart</p>
+      </div>
+      <DynamicList length={5} />
+    </div>
+  );
+}
+
+export default SkillItem;

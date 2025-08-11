@@ -2,9 +2,9 @@ import SecondFromTopLeft from "./components/secondFromTop/second-top-left";
 import zede from "../src/assets/images/zede.png";
 import SelfMotivation from "./components/selfMotivation";
 import FirstTopLeft from "./components/firstTopLeft";
-import Skills from "./components/skills";
 import TitleSkill from "./components/skills";
 import { FaPuzzlePiece } from "react-icons/fa";
+import SkillItem from "./components/skillItem";
 
 function App() {
   return (
@@ -22,7 +22,8 @@ function App() {
             </div>
           </div>
           <SelfMotivation />
-          <TitleSkill icon={FaPuzzlePiece} content={"Skills"} />
+          <TitleSkill icon={<FaPuzzlePiece />} content={"Skills"} />
+          <SkillItem />
         </div>
       </div>
     </div>

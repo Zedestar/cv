@@ -1,0 +1,21 @@
+function App() {
+  return (
+    <div className="h-screen overflow-y-scroll flex justify-center py-4 shadow-lg">
+      <div className="flex w-[60%]">
+        <div className="bg-green text-transparent w-28">hey</div>
+        <div className="py-4 px-2">
+          <div>
+            <div>
+              <p className="text-4xl font-bold">MELKIZEDEKI</p>
+              <p className="text-4xl font-bold">MAGOTA</p>
+              <p className="font-thin">Software Engineer</p>
+            </div>
+          </div>
+          <div></div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default App;

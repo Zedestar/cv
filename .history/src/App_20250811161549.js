@@ -1,0 +1,28 @@
+function App() {
+  return (
+    <div className="h-fit w-9/12 bg-gray-600 place-content-end">
+      <div className="w-full flex">
+        <div className="bg-green text-transparent w-28">hey</div>
+        <div className="py-4 px-2 flex-1 justify-between bg-rose-200">
+          <div className="w-full flex justify-between">
+            <div className="">
+              <div>
+                <p className="text-4xl font-bold">MELKIZEDEKI</p>
+                <p className="text-4xl font-bold">MAGOTA</p>
+                <p className="font-thin">Software Engineer</p>
+              </div>
+              <ul className="flex flex-col">
+                <li></li>
+              </ul>
+            </div>
+            <div>
+              <p>passport</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default App;

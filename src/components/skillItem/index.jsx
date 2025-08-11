@@ -1,14 +1,18 @@
 import DynamicList from "../dynamicList";
+import skillItemData from "./skill-item-data";
 
 function SkillItem() {
   return (
     <div className="flex items-center justify-between">
-      {/* <div className="h-2 w-2 rounded-full bg-lime-800 text-transparent">f</div> */}
-      <div className="flex">
-        <b>Language:&nbsp;</b>
-        <p>Python, Jave, C++, C#, Php, JavaScript, Dart</p>
-      </div>
-      <DynamicList active={4} />
+      {skillItemData.map((item) => (
+        <>
+          <div className="flex">
+            <b>{item.skillName}:&nbsp;</b>
+            <p>{item.skills}</p>
+          </div>
+          <DynamicList active={item.active} />
+        </>
+      ))}
     </div>
   );
 }

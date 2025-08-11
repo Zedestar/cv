@@ -1,0 +1,52 @@
+const skillItemData = [
+  {
+    id: 1,
+    skillName: "Languages",
+    skills: "Dart, JavaScript, Python, Java, C++, C#, PHP",
+    active: 4,
+  },
+  {
+    id: 2,
+    skillName: "Frameworks",
+    skills: "Flutter, React, Django, SpringBoot",
+    active: 4,
+  },
+  {
+    id: 3,
+    skillName: "State Management",
+    skills: "riverpod, Provider, contentProvider, useReducer, Redux",
+    active: 4,
+  },
+  {
+    id: 4,
+    skillName: "APIs",
+    skills: "GraphQL, REST",
+    active: 4,
+  },
+  {
+    id: 5,
+    skillName: "Databases",
+    skills: "PostgreSQL, SQLite, Firebase",
+    active: 4,
+  },
+  {
+    id: 6,
+    skillName: "Styling",
+    skills: "Tailwind CSS, CSS3, BootStrap, HTML5",
+    active: 4,
+  },
+  {
+    id: 7,
+    skillName: "Tools",
+    skills: "Git, Firebase, Figma, Postman",
+    active: 4,
+  },
+  {
+    id: 8,
+    skillName: "Machine Learning",
+    skills:
+      "Data preprocessing with NumPy & Pandas, Model building using scikit-learn, Neural networks with TensorFlow & Keras (basic level), Understanding of supervised & unsupervised learning workflows",
+  },
+];
+
+export default skillItemData;

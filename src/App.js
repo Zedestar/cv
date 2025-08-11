@@ -3,15 +3,16 @@ import zede from "../src/assets/images/zede.png";
 import SelfMotivation from "./components/selfMotivation";
 import FirstTopLeft from "./components/firstTopLeft";
 import TitleSkill from "./components/skills";
-import { FaPuzzlePiece } from "react-icons/fa";
+import { FaPuzzlePiece, FaSuitcase } from "react-icons/fa";
 import SkillItem from "./components/skillItem";
+import Experience from "./components/experience";
 
 function App() {
   return (
-    <div className="h-fit w-7/12 mx-auto my-4 shadow-xl">
+    <div className="h-fit w-6/12 mx-auto my-4 shadow-xl">
       <div className="w-full flex">
         <div className="bg-lime-800 text-transparent w-28">hey</div>
-        <div className="py-4 px-2 flex-1 justify-between space-y-3 bg-gray-100">
+        <div className="py-4 px-2 flex-1 justify-between space-y-4 bg-gray-100">
           <div className="w-full flex justify-between">
             <div className="space-y-3">
               <FirstTopLeft />
@@ -24,6 +25,8 @@ function App() {
           <SelfMotivation />
           <TitleSkill icon={<FaPuzzlePiece />} content={"Skills"} />
           <SkillItem />
+          <TitleSkill icon={<FaSuitcase />} content={"Experience"} />
+          <Experience />
         </div>
       </div>
     </div>

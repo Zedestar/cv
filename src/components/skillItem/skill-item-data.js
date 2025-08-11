@@ -48,6 +48,30 @@ const skillItemData = [
       "Data preprocessing with NumPy & Pandas, Model building using scikit-learn, Neural networks with TensorFlow & Keras (basic level), Understanding of supervised & unsupervised learning workflows",
     active: 4,
   },
+  {
+    id: 9,
+    skillName: "Developement Tools",
+    skills: "Postman, GraphQl Interface, Git and Github",
+    active: 4,
+  },
+  {
+    id: 10,
+    skillName: "Designing Tools",
+    skills: "Figma",
+    active: 3,
+  },
+  {
+    id: 11,
+    skillName: "IDEs",
+    skills: "Vs Code, IntellJ, Pycharm, Android Studio",
+    active: 5,
+  },
+  {
+    id: 12,
+    skillName: "Software Deployment",
+    skills: "Amazon Web Service, Render",
+    active: 4,
+  },
 ];
 
 export default skillItemData;

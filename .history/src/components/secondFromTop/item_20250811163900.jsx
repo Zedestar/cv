@@ -1,0 +1,14 @@
+function SecondTopLeftItem({ item }) {
+  return (
+    <li className="flex items-center justify-between space-x-1">
+      <div className="h-8 w-8 rounded-full flex items-center justify-center bg-green text-white">
+        {item.icon}
+      </div>
+      <div>
+        <p>{item.context}</p>
+      </div>
+    </li>
+  );
+}
+
+export default SecondTopLeftItem;

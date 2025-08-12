@@ -2,7 +2,7 @@ import personalProjectData from "./personal-project-data";
 
 function PersonalProjects() {
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 ml-2">
       {personalProjectData.map((project) => (
         <div key={project.projectName}>
           <h3 className="text-lg font-bold">{project.projectName}</h3>

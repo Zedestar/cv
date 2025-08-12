@@ -2,7 +2,7 @@ import accomplishmentData from "./accomplishment-data";
 
 function Accomplishments() {
   return (
-    <ul className="list-disc pl-6">
+    <ul className="list-disc pl-6 ml-2">
       {accomplishmentData.map((accomplishmentData, index) => (
         <li key={index}>
           <p>{accomplishmentData.description}</p>

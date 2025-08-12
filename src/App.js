@@ -7,6 +7,7 @@ import {
   FaGraduationCap,
   FaLanguage,
   FaPuzzlePiece,
+  FaSmile,
   FaSuitcase,
   FaTools,
   FaTrophy,
@@ -17,13 +18,14 @@ import Education from "./components/education";
 import Languages from "./components/languages";
 import PersonalProjects from "./components/personalProjects";
 import Accomplishments from "./components/accomplishments";
+import Hobbies from "./components/hobbies";
 
 function App() {
   return (
     <div className="h-fit w-6/12 mx-auto my-4 shadow-xl">
       <div className="w-full flex">
         <div className="bg-lime-800 text-transparent w-28">hey</div>
-        <div className="py-4 px-2 flex-1 justify-between space-y-4 bg-gray-100">
+        <div className="py-4 px-2 flex-1 justify-between  bg-gray-100">
           <div className="w-full flex justify-between">
             <div className="space-y-3">
               <FirstTopLeft />
@@ -46,6 +48,8 @@ function App() {
           <PersonalProjects />
           <TitleSkill icon={<FaTrophy />} content={"Accomplishments"} />
           <Accomplishments />
+          <TitleSkill icon={<FaSmile />} content={"Hobbies"} />
+          <Hobbies />
         </div>
       </div>
     </div>

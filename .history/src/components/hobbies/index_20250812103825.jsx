@@ -1,0 +1,16 @@
+import HobbieData from "./hobbies-data";
+
+function Hobbies() {
+  return (
+    <ul>
+      {HobbieData.map((hobbie, index) => (
+        <li key={index} className="flex items-center space-x-2">
+          <div className="bg-lime-800 text-white">{hobbie.icon}</div>
+          <p>{hobbie.hobbie}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default Hobbies;

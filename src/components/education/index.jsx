@@ -2,10 +2,10 @@ import educationData from "./education-data";
 
 function Education({ item }) {
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 ml-2">
       {educationData.map((item, index) => (
         <div className="flex  space-x-1">
-          <div className="bg-lime-800 w-8 flex items-center justify-center text-white shadow-lg">
+          <div className="bg-lime-800 w-8 flex items-center justify-center text-white shadow-lg rounded-sm">
             {<item.icon />}
           </div>
           <div key={index} className="">

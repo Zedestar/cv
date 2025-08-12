@@ -1,0 +1,51 @@
+import SecondFromTopLeft from "./components/secondFromTop/second-top-left";
+import zede from "../src/assets/images/zede.png";
+import SelfMotivation from "./components/selfMotivation";
+import FirstTopLeft from "./components/firstTopLeft";
+import TitleSkill from "./components/skills";
+import {
+  FaGraduationCap,
+  FaLanguage,
+  FaPuzzlePiece,
+  FaSuitcase,
+  FaTools,
+} from "react-icons/fa";
+import SkillItem from "./components/skillItem";
+import Experience from "./components/experience";
+import Education from "./components/education";
+import Languages from "./components/languages";
+import PersonalProjects from "./components/personalProjects";
+
+function App() {
+  return (
+    <div className="h-fit w-6/12 mx-auto my-4 shadow-xl">
+      <div className="w-full flex">
+        <div className="bg-lime-800 text-transparent w-28">hey</div>
+        <div className="py-4 px-2 flex-1 justify-between space-y-4 bg-gray-100">
+          <div className="w-full flex justify-between">
+            <div className="space-y-3">
+              <FirstTopLeft />
+              <SecondFromTopLeft />
+            </div>
+            <div>
+              <img src={zede} alt="ima" className="h-36" />
+            </div>
+          </div>
+          <SelfMotivation />
+          <TitleSkill icon={<FaPuzzlePiece />} content={"Skills"} />
+          <SkillItem />
+          <TitleSkill icon={<FaSuitcase />} content={"Experience"} />
+          <Experience />
+          <TitleSkill icon={<FaGraduationCap />} content={"Education"} />
+          <Education />
+          <TitleSkill icon={<FaLanguage />} content={"Languages"} />
+          <Languages />
+          <TitleSkill icon={<FaTools />} content={"Personal Projects"} />
+          <PersonalProjects />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default App;

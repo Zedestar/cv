@@ -1,0 +1,21 @@
+import personalProjectData from "./personal-project-data";
+
+function PersonalProjects() {
+  return (
+    <div>
+      {personalProjectData.map((project) => (
+        <div key={project.projectName}>
+          <h3 className="text-lg font-bold">{project.projectName}</h3>
+          <p>Backend: {project.backend}</p>
+          <ul className="list-disc italic font-extralight pl-4">
+            {project.description.map((desc, index) => (
+              <li key={index}>{desc}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export default PersonalProjects;

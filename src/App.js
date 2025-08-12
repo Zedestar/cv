@@ -8,11 +8,15 @@ import {
   FaLanguage,
   FaPuzzlePiece,
   FaSuitcase,
+  FaTools,
+  FaTrophy,
 } from "react-icons/fa";
 import SkillItem from "./components/skillItem";
 import Experience from "./components/experience";
 import Education from "./components/education";
 import Languages from "./components/languages";
+import PersonalProjects from "./components/personalProjects";
+import Accomplishments from "./components/accomplishments";
 
 function App() {
   return (
@@ -38,6 +42,10 @@ function App() {
           <Education />
           <TitleSkill icon={<FaLanguage />} content={"Languages"} />
           <Languages />
+          <TitleSkill icon={<FaTools />} content={"Personal Projects"} />
+          <PersonalProjects />
+          <TitleSkill icon={<FaTrophy />} content={"Accomplishments"} />
+          <Accomplishments />
         </div>
       </div>
     </div>

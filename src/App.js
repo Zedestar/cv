@@ -3,10 +3,16 @@ import zede from "../src/assets/images/zede.png";
 import SelfMotivation from "./components/selfMotivation";
 import FirstTopLeft from "./components/firstTopLeft";
 import TitleSkill from "./components/skills";
-import { FaGraduationCap, FaPuzzlePiece, FaSuitcase } from "react-icons/fa";
+import {
+  FaGraduationCap,
+  FaLanguage,
+  FaPuzzlePiece,
+  FaSuitcase,
+} from "react-icons/fa";
 import SkillItem from "./components/skillItem";
 import Experience from "./components/experience";
 import Education from "./components/education";
+import Languages from "./components/languages";
 
 function App() {
   return (
@@ -30,6 +36,8 @@ function App() {
           <Experience />
           <TitleSkill icon={<FaGraduationCap />} content={"Education"} />
           <Education />
+          <TitleSkill icon={<FaLanguage />} content={"Languages"} />
+          <Languages />
         </div>
       </div>
     </div>

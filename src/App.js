@@ -3,9 +3,10 @@ import zede from "../src/assets/images/zede.png";
 import SelfMotivation from "./components/selfMotivation";
 import FirstTopLeft from "./components/firstTopLeft";
 import TitleSkill from "./components/skills";
-import { FaPuzzlePiece, FaSuitcase } from "react-icons/fa";
+import { FaGraduationCap, FaPuzzlePiece, FaSuitcase } from "react-icons/fa";
 import SkillItem from "./components/skillItem";
 import Experience from "./components/experience";
+import Education from "./components/education";
 
 function App() {
   return (
@@ -27,6 +28,8 @@ function App() {
           <SkillItem />
           <TitleSkill icon={<FaSuitcase />} content={"Experience"} />
           <Experience />
+          <TitleSkill icon={<FaGraduationCap />} content={"Education"} />
+          <Education />
         </div>
       </div>
     </div>

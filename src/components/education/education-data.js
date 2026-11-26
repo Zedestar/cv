@@ -1,6 +1,8 @@
 import {
   FaUniversity,
   FaSchool,
+  FaChalkboardTeacher,
+  FaBookOpen,
 } from "react-icons/fa";
 
 const educationData = [
@@ -17,6 +19,20 @@ const educationData = [
     location: "Kigoma",
     graduation_date: "Jul 2020",
     icon: FaSchool,
+  },
+  {
+    level: "O-Level (CSEE)",
+    institution: "Charlotte Secondary School",
+    location: "Morogoro",
+    graduation_date: "Nov 2018",
+    icon: FaChalkboardTeacher,
+  },
+  {
+    level: "Primary School",
+    institution: "Mji Mkuu Primary School",
+    location: "Morogoro",
+    graduation_date: "Oct 2014",
+    icon: FaBookOpen,
   },
 ];
 

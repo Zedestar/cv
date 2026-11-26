@@ -1,6 +1,7 @@
 import SecondFromTopLeft from "./components/secondFromTop/second-top-left";
 import zede from "../src/assets/images/zede.png";
 import SelfMotivation from "./components/selfMotivation";
+import PersonalDetails from "./components/personalDetails";
 import FirstTopLeft from "./components/firstTopLeft";
 import TitleSkill from "./components/skills";
 import {
@@ -35,6 +36,7 @@ function App() {
           <div className="space-y-2">
             <FirstTopLeft />
             <SecondFromTopLeft />
+            <PersonalDetails />
           </div>
           <img
             src={zede}

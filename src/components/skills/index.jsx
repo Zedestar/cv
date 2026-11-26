@@ -1,13 +1,9 @@
 function TitleSkill({ icon, content }) {
   return (
-    <div className="mt-7 mb-2">
-      <div className="flex items-center space-x-2">
-        <div className="h-12 w-12 rounded-full bg-lime-800 text-white flex items-center justify-center text-2xl">
-          {icon}
-        </div>
-        <p className="text-2xl font-bold text-lime-800">{content}</p>
-      </div>
-    </div>
+    <h2 className="mt-4 mb-1.5 flex items-center gap-2 border-b border-lime-800 pb-1 text-lg font-bold text-lime-800 break-after-avoid">
+      <span className="text-base">{icon}</span>
+      {content}
+    </h2>
   );
 }
 

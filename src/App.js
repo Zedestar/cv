@@ -5,66 +5,58 @@ import FirstTopLeft from "./components/firstTopLeft";
 import TitleSkill from "./components/skills";
 import {
   FaGraduationCap,
-  FaLanguage,
   FaPuzzlePiece,
-  FaSmile,
   FaSuitcase,
   FaTools,
-  FaTrophy,
 } from "react-icons/fa";
 import SkillItem from "./components/skillItem";
 import Experience from "./components/experience";
 import Education from "./components/education";
-import Languages from "./components/languages";
 import PersonalProjects from "./components/personalProjects";
 import Accomplishments from "./components/accomplishments";
-import Hobbies from "./components/hobbies";
 import React, { useRef } from "react";
 import { useReactToPrint } from "react-to-print";
 
 function App() {
   const contentRef = useRef(null);
-  const reactToPrintFn = useReactToPrint({ contentRef });
+  const reactToPrintFn = useReactToPrint({
+    contentRef,
+    documentTitle: "Melkizedeki_Magota_CV",
+    pageStyle:
+      "@page { size: A4; margin: 12mm 14mm; } body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }",
+  });
   return (
-    <div>
-      <div ref={contentRef} className="h-fit w-10/12 mx-auto my-4 shadow-xl">
-        <div className="w-full flex">
-          <div className="bg-lime-800 text-transparent w-28">hey</div>
-          <div className="py-4 px-2 flex-1 justify-between  bg-gray-100">
-            <div className="w-full flex justify-between">
-              <div className="space-y-3">
-                <FirstTopLeft />
-                <SecondFromTopLeft />
-              </div>
-              <div>
-                <img src={zede} alt="ima" className="h-36" />
-              </div>
-            </div>
-            <SelfMotivation />
-            <TitleSkill icon={<FaPuzzlePiece />} content={"Skills"} />
-            <SkillItem />
-            <TitleSkill icon={<FaSuitcase />} content={"Experience"} />
-            <Experience />
-            <TitleSkill icon={<FaGraduationCap />} content={"Education"} />
-            <Education />
-            <TitleSkill icon={<FaLanguage />} content={"Languages"} />
-            <Languages />
-            <TitleSkill icon={<FaTools />} content={"Personal Projects"} />
-            <PersonalProjects />
-            <TitleSkill icon={<FaTrophy />} content={"Accomplishments"} />
-            <Accomplishments />
-            <TitleSkill icon={<FaSmile />} content={"Hobbies"} />
-            <Hobbies />
+    <div className="min-h-screen bg-gray-200 py-6 print:min-h-0 print:bg-white print:py-0">
+      <div
+        ref={contentRef}
+        className="cv-page mx-auto w-full max-w-[210mm] bg-white px-[14mm] py-[12mm] text-gray-900 shadow-xl"
+      >
+        <header className="flex items-start justify-between gap-4 border-t-4 border-lime-800 pt-3">
+          <div className="space-y-2">
+            <FirstTopLeft />
+            <SecondFromTopLeft />
           </div>
-        </div>
+          <img
+            src={zede}
+            alt="Melkizedeki Magota"
+            className="h-28 w-auto rounded-sm object-cover"
+          />
+        </header>
+        <SelfMotivation />
+        <TitleSkill icon={<FaPuzzlePiece />} content={"Skills"} />
+        <SkillItem />
+        <TitleSkill icon={<FaSuitcase />} content={"Experience"} />
+        <Experience />
+        <TitleSkill icon={<FaGraduationCap />} content={"Education"} />
+        <Education />
+        <TitleSkill icon={<FaTools />} content={"Personal Projects"} />
+        <PersonalProjects />
+        <Accomplishments />
       </div>
-      <div className="flex items-center justify-center mt-4">
+      <div className="no-print mt-4 flex items-center justify-center">
         <button
-          onClick={() => {
-            reactToPrintFn();
-            // console.log(contentRef.current);
-          }}
-          className="bg-lime-800 p-2 rounded-lg text-white text-lg font-medium"
+          onClick={() => reactToPrintFn()}
+          className="rounded-lg bg-lime-800 p-2 text-lg font-medium text-white"
         >
           Print the document
         </button>

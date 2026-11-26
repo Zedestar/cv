@@ -1,19 +1,24 @@
 import educationData from "./education-data";
 
-function Education({ item }) {
+function Education() {
   return (
-    <div className="space-y-6 ml-2">
-      {educationData.map((item, index) => (
-        <div className="flex  space-x-1">
-          <div className="bg-lime-800 w-8 flex items-center justify-center text-white shadow-lg rounded-sm">
-            {<item.icon />}
-          </div>
-          <div key={index} className="">
-            <p className="font-bold text-lg">{item.level}</p>
-            <div className="">
-              <p className="font-medium">{item.institution}</p>
-              <p className="font-light">{item.location}</p>
-              <i className="text-sm font-extralight">{item.graduation_date}</i>
+    <div className="space-y-2">
+      {educationData.map((item) => (
+        <div key={item.level} className="flex gap-2 break-inside-avoid">
+          <span className="mt-1 text-lime-800">
+            <item.icon />
+          </span>
+          <div className="flex-1">
+            <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+              <h3 className="text-[11pt] font-bold">
+                {item.level}
+                <span className="font-normal">
+                  , {item.institution}, {item.location}
+                </span>
+              </h3>
+              <span className="text-[10pt] text-gray-600">
+                {item.graduation_date}
+              </span>
             </div>
           </div>
         </div>

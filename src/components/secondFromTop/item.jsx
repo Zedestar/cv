@@ -1,12 +1,16 @@
 function SecondTopLeftItem({ item }) {
   return (
-    <li className="flex items-center justify-between space-x-1">
-      <div className="h-6 w-6 rounded-full flex items-center justify-center bg-lime-800 text-white">
+    <li className="flex items-center gap-2">
+      <span className="h-5 w-5 shrink-0 rounded-full flex items-center justify-center bg-lime-800 text-white text-[10px]">
         {item.icon}
-      </div>
-      <div>
-        <p>{item.content}</p>
-      </div>
+      </span>
+      {item.href ? (
+        <a href={item.href} className="hover:underline">
+          {item.content}
+        </a>
+      ) : (
+        <span>{item.content}</span>
+      )}
     </li>
   );
 }

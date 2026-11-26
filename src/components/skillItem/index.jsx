@@ -1,22 +1,15 @@
-import DynamicList from "../dynamicList";
 import skillItemData from "./skill-item-data";
 
 function SkillItem() {
   return (
-    <div className="space-y-3 ml-2">
+    <dl className="grid grid-cols-[max-content_1fr] gap-x-3 gap-y-1 text-[10pt]">
       {skillItemData.map((item) => (
-        <div className="flex items-center justify-between">
-          <div className="flex">
-            <p>
-              {" "}
-              <b>{item.skillName}:&nbsp;</b>
-              {item.skills}
-            </p>
-          </div>
-          <DynamicList active={item.active} />
+        <div key={item.id} className="contents">
+          <dt className="font-semibold">{item.skillName}</dt>
+          <dd>{item.skills}</dd>
         </div>
       ))}
-    </div>
+    </dl>
   );
 }
 

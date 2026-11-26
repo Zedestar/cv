@@ -1,21 +1,10 @@
 const accomplishmentData = [
+  { label: "github.com/Zedestar", link: "https://github.com/Zedestar" },
   {
-    description:
-      "Designed and created website for pastors daughters and sons community",
-    link: "https://psda.onrender.com/",
-  },
-  {
-    description: "I created social media website",
+    label: "Django social media app",
     link: "https://django-socialmediaapp-s2ky.onrender.com/",
   },
-  {
-    description: "I created react quiz app",
-    link: "https://react-quiz-app-f8km.onrender.com/",
-  },
-  {
-    description: "My GitHub repo",
-    link: "https://github.com/Zedestar",
-  },
+  { label: "React quiz app", link: "https://react-quiz-app-f8km.onrender.com/" },
 ];
 
 export default accomplishmentData;

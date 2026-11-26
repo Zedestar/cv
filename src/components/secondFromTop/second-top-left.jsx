@@ -3,7 +3,7 @@ import secondTopLeftData from "./second-top-left-data";
 
 function SecondFromTopLeft() {
   return (
-    <ul className="flex flex-col space-y-2 w-fit">
+    <ul className="flex flex-col gap-1 text-[10pt]">
       {secondTopLeftData.map((item) => (
         <SecondTopLeftItem item={item} key={item.id} />
       ))}

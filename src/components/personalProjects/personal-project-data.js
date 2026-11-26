@@ -1,57 +1,24 @@
 const personalProjectData = [
   {
-    projectName: "E-Commerce System",
-    platform: "Django",
+    projectName: "TPI-PTA, TRA Innovation Challenge entry",
+    platform: "Python, pandas, scikit-learn, LightGBM",
     description: [
-      "Built a full-featured online shopping backend with product listings, cart, checkout, and payment integration",
-      "Implemented user authentication and an admin panel for managing orders and inventory",
-    ],
-  },
-  {
-    projectName: "Blog Application",
-    platform: "Django",
-    description: [
-      "Developed a complete blog engine with post creation, editing, commenting, and category tagging",
-      "Designed a clean admin dashboard and RESTful API endpoints for future frontend integration",
+      "Built a LightGBM classifier for mobile money transactions to support presumptive tax assessment in Tanzania's informal sector, and submitted it as a 12-page formal entry.",
     ],
   },
   {
     projectName: "PDSA Community Portal",
-    frontend: "React",
-    backend: "Django",
+    platform: "React, Django",
+    link: "https://psda.onrender.com/",
     description: [
-      "Built a member management system to track pastor's sons and daughters",
-      "Implemented event scheduling with RSVP and notifications for church gatherings",
-      "Developed secure user authentication and personalized dashboards",
-      "Enabled community discussions and resource sharing among members",
+      "A community portal for pastors' sons and daughters with member management, event RSVPs and notifications.",
     ],
   },
   {
-    projectName: "Kuku App (Poultry Management)",
-    frontend: "Flutter",
-    backend: "Django",
+    projectName: "Kuku App, poultry management",
+    platform: "Flutter, Django GraphQL",
     description: [
-      "Built a hybrid mobile app to manage poultry data such as disease tracking, knowledge center, and expert advice",
-      "Integrated Flutter frontend with Django backend using GraphQL APIs",
-      "Added features for notifications, image uploads, and form handling",
-    ],
-  },
-  {
-    projectName: "Advanced Expense Tracker",
-    platform: "Flutter",
-    description: [
-      "Developed a personal finance tracker with bar chart analysis, filtering, and category-based tracking",
-      "Used Provider for state management and SQLite for local data storage",
-    ],
-  },
-  {
-    projectName: "Industrial Practical Training Project",
-    frontend: "React",
-    backend: "Django",
-    description: [
-      "Contributed to an internal system during internship at Tele Enterprises",
-      "Created dynamic frontend components using React and with Tailwind CSS",
-      "Integrated GraphQL APIs from the Django backend for efficient data interaction",
+      "A mobile app for poultry keepers with disease tracking, a knowledge centre and expert advice.",
     ],
   },
 ];

@@ -1,9 +1,12 @@
 function FirstTopLeft() {
   return (
-    <div className="space-y-2">
-      <p className="text-4xl font-bold text-lime-800">MELKIZEDEKI</p>
-      <p className="text-4xl font-bold text-lime-800">MAGOTA</p>
-      <p className="font-thin">Software Engineer</p>
+    <div>
+      <h1 className="text-3xl font-bold leading-tight text-lime-800">
+        MELKIZEDEKI MAGOTA
+      </h1>
+      <p className="text-base font-medium text-gray-700">
+        Full-Stack Software Developer
+      </p>
     </div>
   );
 }

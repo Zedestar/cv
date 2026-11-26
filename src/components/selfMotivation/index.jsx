@@ -1,15 +1,13 @@
 function SelfMotivation() {
   return (
-    <div className="text-sm font-thin">
-      <p>
-        Self-motivated and detail-oriented frontend developer with practical
-        experience in building responsive and interactive web and mobile
-        applications using Flutter, React, and Tailwind CSS. Passionate about
-        clean UI design, smooth user experiences, and modern development tools.
-        Currently focused on fullstack integrations using Django and GraphQL as
-        well as Spring Boot and REST
-      </p>
-    </div>
+    <p className="mt-4 text-[10.5pt] leading-relaxed">
+      Full-stack developer at eGA's Research, Innovation and Development
+      Centre, building government and institutional systems in Tanzania with
+      Django/GraphQL, Spring Boot, Angular and Flutter. Experienced in secure
+      authentication (Keycloak SSO, OAuth2, 2FA), taking mobile apps through
+      App Store and Play Store review, and running self-hosted infrastructure
+      with CI/CD. Fluent in English and Swahili.
+    </p>
   );
 }
 
